@@ -1,0 +1,146 @@
+:root {
+	--cor-cabecario: #336666;
+	--cor-campeao: #CCCCFF;
+	--cor-campeao-hover: #CCFFFF;
+	--cor-texto-cabecario: #FFFFFF;
+	--cor-link-cabecario-hover: #99FF99;
+	--cor-titulo-artigo: #006600;
+}
+
+body {
+	margin: 0
+}
+
+header, footer {
+	background: var(--cor-cabecario);
+	margin: 0;
+	padding: 1em;
+	color: var(--cor-texto-cabecario);
+	width: 100vw;
+}
+
+header a, footer a {
+	color: var(--cor-cabecario);
+	background: var(--cor-texto-cabecario);
+	font-family: "Lucida Console", "Courier New", monospace;
+	font-size: 1.5em;
+	padding: 0.5em;
+	margin: 1em;
+	border-radius: 8px;
+	text-decoration: none;
+	transition: ease 0.2s;
+}
+
+header a:hover footer a:hover{
+	background: var(--cor-link-cabecario-hover);
+}
+
+h2 {
+	font-size: 2em;
+	margin: 0 0 0.5rem 2rem;
+	color: var(--cor-titulo-artigo);
+}
+
+p {
+	max-width: 30em;
+}
+
+div.container {
+	width: 100%;
+	text-align: center;
+}
+
+.container > article {
+	width: max-content;
+	text-align: justify;
+	margin: auto;
+}
+
+p.extenso::first-letter {
+	font-size: 2em;
+}
+
+#lista-de-campeoes > li {
+	padding: 0.5rem;
+	background: var(--cor-campeao);
+	border-radius: 0.5rem;
+	transition: ease 0.5s;
+}
+
+li {
+	transition: transform 0.2s;
+}
+
+li:hover {
+	transform: translateY(-4px);
+}
+
+#lista-de-campeoes > li:hover {
+	transform: translateY(-12px);
+	background: var(--cor-campeao-hover);
+}
+
+#lista-de-campeoes {
+	column-count: 2;
+	list-style-type: none;
+	padding: 0 2rem;
+	margin: 0;
+}
+
+#lista-de-campeoes h3 {
+	margin: 0; /* alinhamento horizontal */
+}
+
+#lista-de-campeoes figcaption {
+	min-width: 10em;
+}
+
+#lista-de-campeoes figure > img {
+	width: 300px;
+	max-width: 100%;
+}
+
+@media (max-width: 600px) {
+ 	/* tudo aqui dentro só vale em telas de até 600px de largura */
+ 	#lista-de-campeoes figure > img {	
+ 		width: 50%;
+  	}
+  
+	#lista-de-campeoes figcaption {
+		max-width: 50%;
+	}
+	
+	#lista-de-campeoes li {
+		margin: 1em;
+	}
+	
+	#lista-de-campeoes {
+		column-count: 1;
+  }
+}
+
+figure {
+	border-radius: 0;
+	width: max-content;
+}
+
+figure, figure > img {
+	transition: ease 0.5s;
+}
+
+figcaption {
+	font-size: 0.75rem;
+}
+
+figure:hover {
+	transform: scale(125%);
+	border-radius: 8px;
+	background: var(--cor-campeao);
+	padding: 0.5em;
+	width: max-content;
+	border: solid 1px black;
+}
+
+figure:hover > img {
+	border-radius: 8px
+}

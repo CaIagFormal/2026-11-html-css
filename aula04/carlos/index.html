@@ -1,6 +1,9 @@
 <!DOCTYPE HTML>
 <html lang="pt-BR">
     <head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="estilo.css">
         <title>Xadrez 960</title>
     </head>
     <body>
@@ -16,41 +19,57 @@
         <hr>
 
         <main>
+		<div role="container" class="container">
         <h2 id="sobre">Sobre</h2>
         <article>
-            <p>Xadrez 960, titulado 'Fischerandom' pelo autor, é uma variante do jogo clássico que 
+            <p class="extenso">Xadrez 960, titulado 'Fischerandom' pelo autor, é uma variante do jogo clássico que 
             se diferencia por suas 960 posições iniciais de jogo. Outras regras como peças e como
             elas se movem permanecem, mas são acomodadas para o formato do tabuleiro.
             </p>
         </article>
+		</div>
         <hr>
 
+		<div role="container" class="container">
         <h2 id="regras">Regras</h2>
         <article>
-            <p>A posição inicial das peças deve seguir as seguintes regras:</p>
+            <p class="extenso">A posição inicial das peças deve seguir as seguintes regras:</p>
             <ol>
                 <li>Os peões continuam na segunda fileira.</li>
                 <li>Deve haver apenas um bispo de casa branca e um bispo de casa preta.</li>
                 <li>O rei deve ser posicionado entre as duas torres. (não precisa ser em casas vizinhas)</li>
             </ol>
         </article>
+		</div>
         <hr>
 
+		<div role="container" class="container">
         <h2 id="origem">Origem</h2>
         <article>
-            <p>No ano de 1996, o <a href="https://pt.wikipedia.org/wiki/Bobby_Fischer">ex-campeão de Xadrez 
+			<figure>
+					<img src="imagens/bobby-fischer.jfif" alt="Bobby Fischer aos 64 anos">
+					<figcaption>Foto de Yuriko Nakao / © Reuters <a href="https://www.publico.pt/2008/01/18/desporto/noticia/morreu-o-antigo-campeao-de-xadrez-bobby-fischer-1317038">(Fonte)</a></figcaption>
+			</figure>
+            <p class="extenso">No ano de 1996, o <a href="https://pt.wikipedia.org/wiki/Bobby_Fischer">ex-campeão de Xadrez 
             <abbr title="Robert James Fischer">Bobby Fischer</abbr></a> viu que o Xadrez era um jogo baseado
             em aberturas. Com isso em mente, ele decidiu criar uma variante onde as aberturas são aleatorizadas
             e dá espaço para enfatizar o resto da partida.
         </p>
         </article>
+		</div>
         <hr>
         
+		<div role="container" class="container">
         <h2 id="campeoes">Campeões</h2>
         <article>
-        <div role="container"> <!--denotar função para simplificar-->
+        <ul id="lista-de-campeoes">
+			<li>
             <h3>Péter Lékó</h3>
             <section>
+				<figure>
+					<img src="imagens/peter-leko.webp" alt="Imagem de Peter Leko aos 17 anos">
+					<figcaption>Tirada em Dortmund, 1996. Foto de Frederic Friedel <a href="https://players.chessbase.com/en/player/leko_peter/">(Fonte)</a></figcaption>
+				</figure>
                 <h4>Campeonato</h4>
                 <ul>
                     <li>Ano: 1996</li>
@@ -63,9 +82,15 @@
                 </ul>
                 <p>Vencedor do primeiro campeonato de Xadrez 960.</p>
                 <p>Saiba mais na <a href="https://pt.wikipedia.org/wiki/P%C3%A9ter_L%C3%A9k%C3%B3">Wikipédia</a></p>
-            </section>
+            </section></li>
+			<li>
             <h3>Hikaru Nakamura</h3>
             <section>
+				<figure>
+					<img src="imagens/hikaru-nakamura.webp" alt="Imagem de Hikaru Nakamura aos 22 anos" >
+					<figcaption>Tirada em Amsterdam, 2009. Foto de Calle Erlandsson <a href="https://players.chessbase.com/en/player/leko_peter/">(Fonte)</a></figcaption>
+				</figure>
+			
                 <h4>Campeonato</h4>
                 <ul>
                     <li>Ano: 2009</li>
@@ -78,10 +103,11 @@
                 </ul>
                 <p>Vencedor do último campeonato de Xadrez960 hospedado pela Chess Classic.<p>
                 <p>Saiba mais na <a href="https://pt.wikipedia.org/wiki/Hikaru_Nakamura">Wikipédia</a></p>
-            </section>
-        </div>
+            </section></li>
+        </ul>
         <aside>*Idade contemporânea ao campeonato mencionado.</aside>
         </article>
+		</div>
         </main>
 
         <hr>
